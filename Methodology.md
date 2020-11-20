@@ -2,7 +2,8 @@
 In order to collect historical and live data from the Purple Air, Kestrel, and CampbellSci sensors, a set of hybrid methodologies were deployed in zabbix. The same methodologies can also be used with future sensors.
 To load historical data into zabbix, a series of hosts and items were first configured. Each item was of the type “trapper” and allowed incoming data from the ip address of the machine creating the historical files. Because of Ohio University's security protocols, all historical data could only be pushed to the server from hosts within Ohio University’s network.
 
-### Purple Air
+## Purple Air
+### Historical Data
 All Purple Air historical data can be downloaded using Purple Air’s sensor data download tool. The tool provides four csv files (with all collected parameters inconveniently divided among the four) containing all (2 minute averages) data from the device’s deployment to the current time. The csv files can then be formatted using PurpleAir from the dataloggers module.
 
 Contents of purple air historical data files (.csv columns):
@@ -36,3 +37,6 @@ The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to 
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
+
+### Live Data
+Capturing live data from purple air requires the configuration of at least two items: an HTTP agent item, and a dependant item. The HTTP agent will send a GET request to a specified url, then collect the page's contents. Ensure the item's update interval is set to 120s (Purple Air updates every 2 minutes), and "convert to JSON" is checked. 
