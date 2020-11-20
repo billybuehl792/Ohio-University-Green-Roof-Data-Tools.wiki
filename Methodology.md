@@ -1,0 +1,38 @@
+## Overview
+In order to collect historical and live data from the Purple Air, Kestrel, and CampbellSci sensors, a set of hybrid methodologies were deployed in zabbix. The same methodologies can also be used with future sensors.
+To load historical data into zabbix, a series of hosts and items were first configured. Each item was of the type “trapper” and allowed incoming data from the ip address of the machine creating the historical files. Because of Ohio University's security protocols, all historical data could only be pushed to the server from hosts within Ohio University’s network.
+
+### Purple Air
+All Purple Air historical data can be downloaded using Purple Air’s sensor data download tool. The tool provides four csv files (with all collected parameters inconveniently divided among the four) containing all (2 minute averages) data from the device’s deployment to the current time. The csv files can then be formatted using PurpleAir from the dataloggers module.
+
+Contents of purple air historical data files (.csv columns):
+```
+A Primary:
+created_at,entry_id,PM1.0_CF1_ug/m3,PM2.5_CF1_ug/m3,PM10.0_CF1_ug/m3,UptimeMinutes,RSSI_dbm,Temperature_F,Humidity_%,PM2.5_ATM_ug/m3,
+A Secondary:
+created_at,entry_id,>=0.3um/dl,>=0.5um/dl,>1.0um/dl,>=2.5um/dl,>=5.0um/dl,>=10.0um/dl,PM1.0_ATM_ug/m3,PM10_ATM_ug/m3,
+B Primary:
+created_at,entry_id,PM1.0_CF1_ug/m3,PM2.5_CF1_ug/m3,PM10.0_CF1_ug/m3,UptimeMinutes,ADC,Pressure_hpa,IAQ,PM2.5_ATM_ug/m3,
+B Secondary:
+created_at,entry_id,>=0.3um/dl,>=0.5um/dl,>1.0um/dl,>=2.5um/dl,>=5.0um/dl,>=10.0um/dl,PM1.0_ATM_ug/m3,PM10_ATM_ug/m3,
+```
+
+To create a PurpleAir object and retrieve formatted historical data, use the following code:
+```
+from dataloggers import PurpleAir
+
+p = PurpleAir({purple air device name}, {purple air device id})
+purple_file = {purple air historical data file}
+purple_data = p.get_data(purple_file)
+```
+
+The purple_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
+```
+from dataloggers import write_txt
+write_txt(purple_data)
+``` 
+
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+```
+zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
+```
