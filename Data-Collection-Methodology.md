@@ -1,6 +1,6 @@
 ## Overview
-In order to collect historical and live data from the Purple Air, Kestrel, and CampbellSci sensors, a set of hybrid methodologies were deployed in zabbix. The same methodologies can also be used with future sensors.
-To load historical data into zabbix, a series of hosts and items were first configured. Each item was of the type “trapper” and allowed incoming data from the ip address of the machine creating the historical files. Because of Ohio University's security protocols, all historical data could only be pushed to the server from hosts within Ohio University’s network.
+In order to collect historical and live data from the Purple Air, Kestrel, and CampbellSci sensors, a set of hybrid methodologies is deployed in zabbix. The same methodologies can also be used with future sensors.
+To load historical data into zabbix, a series of hosts and items must first be configured. Each item was of the type “trapper” and allowed incoming data from the ip address of the machine creating the historical files. Because of Ohio University's security protocols, all historical data can only be pushed to the server from hosts within Ohio University’s network. Once historical data has been loaded, zabbix trapper items may be altered to collect live data.
 
 ## Purple Air
 ### Historical Data
@@ -94,3 +94,14 @@ zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt f
 
 ## CampbellSci
 # Historical Data
+Custom CampbellSci historical data can be obtained from the CampbellSci CR1000X webserver or downloaded manually through the CampbellSci LoggerNet software. To access all historical data from the web server, use the following query: 
+```
+http://{ip of CampbellSci Device}/?command=dataquery&uri=dl:{data table}&format={query format: json, html}&mode=since-time&p1={YYYY-MM-DD}
+```
+
+Downloaded CampbellSci .dat files come in the following format (header lines):
+```
+Device Information row
+Timestamp,  Record  , parameter_x, parameter_y, parameter_n
+{ units }, { units }, {  units  }, {  units  }, {  units  }
+```
