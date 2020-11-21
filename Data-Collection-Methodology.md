@@ -93,7 +93,7 @@ zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt f
 ```
 
 ## CampbellSci
-# Historical Data
+### Historical Data
 Custom CampbellSci historical data can be obtained from the CampbellSci CR1000X webserver or downloaded manually through the CampbellSci LoggerNet software. To access all historical data from the web server, use the following query: 
 ```
 http://{ip of CampbellSci Device}/?command=dataquery&uri=dl:{data table}&format={query format: json, html}&mode=since-time&p1={YYYY-MM-DD}
@@ -104,4 +104,23 @@ Downloaded CampbellSci .dat files come in the following format (header lines):
 Device Information row
 Timestamp,  Record  , parameter_x, parameter_y, parameter_n
 { units }, { units }, {  units  }, {  units  }, {  units  }
+```
+To create a CampbellSci object and retrieve formatted historical data from the .dat file, use the following code:
+```
+from dataloggers import CampbellSci
+
+c = CampbellSci({device name})
+c_file = {campbell sci .dat file}
+campbell_data = c.get_data(c_file)
+```
+
+The campbell_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
+```
+from dataloggers import write_txt
+write_txt(campbell_data)
+``` 
+
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+```
+zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
