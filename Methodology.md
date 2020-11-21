@@ -39,8 +39,13 @@ zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt f
 ```
 
 ### Live Data
-Capturing live data from purple air requires the configuration of at least two items: an HTTP agent item, and a dependant item. The HTTP agent will send a GET request to a specified url, then collect the page's contents. Ensure the item's update interval is set to 120s (Purple Air updates every 2 minutes), and "convert to JSON" is checked. 
+Capturing live data from purple air requires the configuration of at least two items: an HTTP agent item, and a dependant item. The HTTP agent will send a GET request to a specified url, then collect the page's contents. Ensure the item's update interval is set to 120s (Purple Air updates every 2 minutes), history storage is set to "do not keep history", and "convert to JSON" is checked. 
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_http_item_0.png]]
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_http_item_1.png]]
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_http_item_2.png]]
+
+After the HTTP agent has been created, individual dependant items must also be configured to pull data from the HTTP agent response data.
+If historical data was loaded into zabbix trapper items, the trapper items must be changed to dependant items to both keep loaded data and collect future live data. To create a dependant item, set the item's type to "dependant item", set the item's master item to the preconfigured HTTP item, and add a preprocessing step to select the specific JSON element from the HTTP agent's response content.
+
+
