@@ -98,7 +98,7 @@ Custom CampbellSci historical data can be obtained from the CampbellSci CR1000X 
 ```
 http://{ip of CampbellSci Device}/?command=dataquery&uri=dl:{data table}&format={query format: json, html}&mode=since-time&p1={YYYY-MM-DD}
 ```
-
+For more information on the CampbellSci API/ web server visit this [page](https://help.campbellsci.com/crbasic/cr300/#Info/webserverapicommands1.htm?TocPath=CRBasic%2520Programming%257CWeb%2520Server%252FAPI%2520Commands%257C_____0).
 Downloaded CampbellSci .dat files come in the following format (header lines):
 ```
 Device Information row
