@@ -49,5 +49,23 @@ After the HTTP agent has been created, individual dependant items must also be c
 If historical data was loaded into zabbix trapper items, the trapper items must be changed to dependant items to both keep loaded data and collect future live data. To create a dependant item, set the item's type to "dependant item", set the item's master item to the preconfigured HTTP item, and add a preprocessing step to select the specific JSON element from the HTTP agent's response content.
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_0.png]]
+
+To process the HTTP JSON response, use JQuery.
+
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_1.png]]
 
+After dependant items have been created (or trapper items have been changed to dependant items), zabbix should be able to display all historical and live Purple Air data.
+
+## Kestrel
+### Historical Data
+Because the Kestrel sensors have no way of retrieving live data, data can only be pushed manually by a data mule.
+Once Kestrel historical data has been retrieved from the Kestrel device, it can be formatted and sent to zabbix using Kestrel from dataloggers. 
+
+Kestrel .xlsx files come in the following format (header lines):
+```
+Device Name,         {  device name  }
+Device Model,        { device model  }
+Serial Number,       {     serial    }
+FORMATTED DATE-TIME, {   parameter   }, {   parameter   }, {   parameter   }, {   parameter   }
+YYYY-MM-DD HH:MM:SS, {parameter units}, {parameter units}, {parameter units}, {parameter units}
+```
