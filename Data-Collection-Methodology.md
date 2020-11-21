@@ -69,3 +69,25 @@ Serial Number,       {     serial    }
 FORMATTED DATE-TIME, {   parameter   }, {   parameter   }, {   parameter   }, {   parameter   }
 YYYY-MM-DD HH:MM:SS, {parameter units}, {parameter units}, {parameter units}, {parameter units}
 ```
+
+To create a Kestrel object and retrieve formatted historical data, use the following code:
+```
+from dataloggers import Kestrel
+
+k = Kestrel({kestrel name})
+kestrel_file = {kestrel .xlsx file}
+kestrel_wb = k.mk_workbook(kestrel_file)
+kestrel_sheets = k.get_sheetnames(kestrel_wb)
+kestrel_data = k.get_data(kestrel_wb, kestrel_sheets[0])
+```
+
+The purple_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
+```
+from dataloggers import write_txt
+write_txt(purple_data)
+``` 
+
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+```
+zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
+```
