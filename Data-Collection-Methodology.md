@@ -33,7 +33,7 @@ from dataloggers import write_txt
 write_txt(purple_data)
 ``` 
 
-The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Zabbix-UI-Configuration-and-Administration). See [using zabbix-sender](#) for information on using the zabbix sender)
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
@@ -87,7 +87,7 @@ from dataloggers import write_txt
 write_txt(kestrel_data)
 ``` 
 
-The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Zabbix-UI-Configuration-and-Administration). See [using zabbix-sender](#) for information on using the zabbix sender)
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
@@ -121,7 +121,7 @@ from dataloggers import write_txt
 write_txt(campbell_data)
 ``` 
 
-The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
+The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Zabbix-UI-Configuration-and-Administration). See [using zabbix-sender](#) for information on using the zabbix sender)
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
