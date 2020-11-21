@@ -99,6 +99,7 @@ Custom CampbellSci historical data can be obtained from the CampbellSci CR1000X 
 http://{ip of CampbellSci Device}/?command=dataquery&uri=dl:{data table}&format={query format: json, html}&mode=since-time&p1={YYYY-MM-DD}
 ```
 For more information on the CampbellSci API/ web server visit this [page](https://help.campbellsci.com/crbasic/cr300/#Info/webserverapicommands1.htm?TocPath=CRBasic%2520Programming%257CWeb%2520Server%252FAPI%2520Commands%257C_____0).
+
 Downloaded CampbellSci .dat files come in the following format (header lines):
 ```
 Device Information row
@@ -123,4 +124,12 @@ write_txt(campbell_data)
 The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
+```
+
+### Live Data
+Collecting live CampbellSci data functions the same as collecting live Purple Air data. After loading all historical data, a HTTP agent item can be created and trapper items can be changed to dependant items that process the master (HTTP) item response content.
+
+To retrieve live JSON formatted data from the CampbellSci CR1000X issue a GET request or create an HTTP agent item for the following page:
+```
+http://{campbellSci device ip}/?command=dataquery&uri=dl:{campbellSci data table}&format=json&mode=most-recent
 ```
