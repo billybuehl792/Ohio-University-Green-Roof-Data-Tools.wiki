@@ -25,6 +25,6 @@ Users also have the option of displaying data as plain text. In the top right co
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_simple_graph.png]]
 
-For greater control of graph display, the “Graphs” tab (configuration will be discussed later) should be used. The “Graphs” tab enables greater control of graph axes along with the ability to graph multiple items. To access the “Graphs” page, navigate to monitoring/graphs, then at the top of the page select a specific pre-configured graph.
+For greater control of graph display, the “Graphs” tab should be used. The “Graphs” tab enables greater control of graph axes along with the ability to graph multiple items. To access the “Graphs” page, navigate to monitoring/graphs, then at the top of the page select a specific pre-configured graph.
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_graphs.png]]
