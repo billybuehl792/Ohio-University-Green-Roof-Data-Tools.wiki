@@ -50,7 +50,7 @@ If historical data was loaded into zabbix trapper items, the trapper items must 
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_0.png]]
 
-To process the HTTP JSON response, use JQuery.
+To process the HTTP JSON response, use JQuery to select the desired parameter.
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_1.png]]
 
@@ -81,13 +81,16 @@ kestrel_sheets = k.get_sheetnames(kestrel_wb)
 kestrel_data = k.get_data(kestrel_wb, kestrel_sheets[0])
 ```
 
-The purple_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
+The kestrel_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
 ```
 from dataloggers import write_txt
-write_txt(purple_data)
+write_txt(kestrel_data)
 ``` 
 
 The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix items](#). See [using zabbix-sender](#) for information on using the zabbix sender)
 ```
 zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt file}
 ```
+
+## CampbellSci
+# Historical Data
