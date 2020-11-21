@@ -41,4 +41,4 @@ zabbix_sender -z {ip of zabbix server} -I {ip of sender} -T -i {formatted .txt f
 ### Live Data
 Capturing live data from purple air requires the configuration of at least two items: an HTTP agent item, and a dependant item. The HTTP agent will send a GET request to a specified url, then collect the page's contents. Ensure the item's update interval is set to 120s (Purple Air updates every 2 minutes), and "convert to JSON" is checked. 
 
-[[images/zabbix_http_item_1.png]]
+[[/images/zabbix_http_item_1.png]]
