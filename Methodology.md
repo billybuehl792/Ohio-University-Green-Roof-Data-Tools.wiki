@@ -48,4 +48,6 @@ Capturing live data from purple air requires the configuration of at least two i
 After the HTTP agent has been created, individual dependant items must also be configured to pull data from the HTTP agent response data.
 If historical data was loaded into zabbix trapper items, the trapper items must be changed to dependant items to both keep loaded data and collect future live data. To create a dependant item, set the item's type to "dependant item", set the item's master item to the preconfigured HTTP item, and add a preprocessing step to select the specific JSON element from the HTTP agent's response content.
 
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_0.png]]
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_dependant_1.png]]
 
