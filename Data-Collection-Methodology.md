@@ -90,7 +90,7 @@ After dependant items have been created (or trapper items have been changed to d
 Because the Kestrel sensors have no way of retrieving live data, data can only be pushed manually by a data mule.
 Once Kestrel historical data has been retrieved from the Kestrel device, it can be formatted and sent to zabbix using Kestrel from dataloggers. 
 
-Kestrel .xlsx files come in the following format (header lines):
+Kestrel .csv files come in the following format (header lines):
 ```
 Device Name,         {  device name  }
 Device Model,        { device model  }
@@ -104,10 +104,8 @@ To create a Kestrel object and retrieve formatted historical data, use the follo
 from dataloggers import Kestrel
 
 k = Kestrel({kestrel name})
-kestrel_file = {kestrel .xlsx file}
-kestrel_wb = k.mk_workbook(kestrel_file)
-kestrel_sheets = k.get_sheetnames(kestrel_wb)
-kestrel_data = k.get_data(kestrel_wb, kestrel_sheets[0])
+kestrel_file = '{kestrel_file}'
+kestrel_data = k.format_csv(kestrel_file)
 ```
 
 The kestrel_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
