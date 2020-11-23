@@ -2,6 +2,7 @@
 * [Zabbix Sender Documentation](https://www.zabbix.com/documentation/4.2/manpages/zabbix_sender)
 * [Zabbix Items Documentation](https://www.zabbix.com/documentation/4.2/manual/config/items/item)
 * [Installing Zabbix Sender/ Agent](https://tecadmin.net/how-to-install-zabbix-agent-on-ubuntu-20-04/)
+* [Zabbix API Overview](https://www.youtube.com/watch?v=1xSmYX9glvM&t=1261s)
 * [CRBasic Documentation](https://help.campbellsci.com/crbasic/cr300/#Info/webserverapicommands1.htm?TocPath=CRBasic%2520Programming%257CWeb%2520Server%252FAPI%2520Commands%257C_____0)
 * [Purple Air Documentation](https://www2.purpleair.com/community/faq)
 * [Purple Air Historical Data Download](https://www.purpleair.com/sensorlist?show=36031)
