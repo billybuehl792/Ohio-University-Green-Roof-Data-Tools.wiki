@@ -27,4 +27,4 @@ Graphs of individual parameters can be accessed by clicking the parameter name o
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_time_selection.png]]
 
 ## Configuration Pages
-For information on OUGR configuration, navigate to [configuring OUGR web app](#)
+For information on OUGR configuration, navigate to [configuring OUGR web app](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Configuring-OUGR-Web-App)
