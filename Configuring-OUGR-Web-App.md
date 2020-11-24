@@ -49,9 +49,7 @@ A parameter is any logical metric recorded by a data logging device (ex. tempera
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_parameter.png]]
 
 ### Edit Parameter
-To edit parameter, select "edit" in the first column and row of the desired parameter. 
-
-[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_edit_parameter.png]]
+To edit parameter, select "edit" in the first column and row of the desired parameter. This process is the same as editing a user or a device.
 
 ### Delete Parameter
 Deleting a parameter functions identically to deleting a user or device. (Note: deleting a parameter will also delete all data associated with the parameter)
