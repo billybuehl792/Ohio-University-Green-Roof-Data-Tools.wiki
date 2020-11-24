@@ -1,7 +1,7 @@
 # OUGR Documentation
 * [Home][home]
 * [Navigating Zabbix][nav]
-* [Configuration][conf]
+* [Configuring Zabbix][conf]
 * [Methodology][methods]
 * [Issues and Improvements][issues]
 * [Conclusion][conclusion]
