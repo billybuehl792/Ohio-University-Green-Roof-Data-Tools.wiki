@@ -24,3 +24,8 @@ Users may be deleted by selecting "delete" in the first column and row of the de
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_delete_user.png]]
 
+After users are created, edited, or deleted, admins will be redirected back to the configuration page where they will see a flashed message about their action in the top right of the screen.
+
+
+## Create/ Edit/ Delete Devices
+
