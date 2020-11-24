@@ -44,4 +44,16 @@ Deleting a device functions the same as deleting a standard user. (Note: deletin
 
 ## Create/ Edit/ Delete Parameters
 ### Create Parameter
-A parameter is any logical metric recorded by a data logging device (ex. temperature, humidity, pressure). To create a parameter select "+new parameter" in the last row of the parameters tables.
+A parameter is any logical metric recorded by a data logging device (ex. temperature, humidity, pressure). To create a parameter select "+new parameter" in the last row of the parameters tables. The parameter will ask for a name, description, and parent device. For the description, it's best to include the units the parameter is measured in.
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_parameter.png]]
+
+### Edit Parameter
+To edit parameter, select "edit" in the first column and row of the desired parameter. 
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_edit_parameter.png]]
+
+### Delete Parameter
+Deleting a parameter functions identically to deleting a user or device. (Note: deleting a parameter will also delete all data associated with the parameter)
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_delete_parameter.png]]
