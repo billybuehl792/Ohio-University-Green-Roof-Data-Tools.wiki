@@ -1,4 +1,14 @@
 # Overview
-In order to configure OUGR, the user must be logged in as an admin user. Once logged in as an admin, a configuration link is available in the nav. 
+In order to configure OUGR, the user must be logged in as an admin user. Once logged in as an admin, a configuration link is available in the nav. From the configuration menu, admin users have the ability to create, edit, and delete standard users, data logging devices, and parameters (along with the parameter's data).
 
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_admin_home.png]]
 
+## Configuration Page
+The configuration page can be accessed through the nav bar (as an admin user). The page displays tables of configured users, data logging devices, and parameters along with each table item's id, public_id, name, description, etc. The configuration page also enables bulk data uploading through a formatted csv file.
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_conf.png]]
+
+## Create/ Edit/ Delete Users
+To create a user, select "+new user" in the last row of the users table. Usernames and passwords must be longer than 7 characters and contain numbers. (Note: Only standard users can be created through the frontend interface for security reasons)
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_user.png]]
