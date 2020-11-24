@@ -6,8 +6,8 @@
 * [Issues and Improvements][issues]
 * [Conclusion][conclusion]
 * [Resources][resources]
-* OUGR Web App
-  * [Overview][ougr_overview]
+* [OUGR Web App][ougr_overview]
+  * [Navigating OUGR][ougr_nav]
 
 [home]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki
 [methods]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Data-Collection-Methodology
@@ -18,3 +18,4 @@
 [resources]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Resources
 
 [ougr_overview]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/OUGR-Web-App
+[ougr_nav]: #
