@@ -28,4 +28,7 @@ After users are created, edited, or deleted, admins will be redirected back to t
 
 
 ## Create/ Edit/ Delete Devices
+### Create Device
+A "device" in OUGR is defined as "any physical unit that collects data". To create a device, select "+new device" in the last row of the devices table. The device name should be short and specific (ex. purpleair or kestrel), the device description should contain a brief summary of the data collected by the device, and the device collection method should describe how data is retrieved from the device (ex. HTTP request, data mule, etc.).
 
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_device.png]]
