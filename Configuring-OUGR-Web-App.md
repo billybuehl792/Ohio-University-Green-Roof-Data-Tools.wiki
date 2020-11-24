@@ -55,3 +55,11 @@ To edit parameter, select "edit" in the first column and row of the desired para
 Deleting a parameter functions identically to deleting a user or device. (Note: deleting a parameter will also delete all data associated with the parameter)
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_delete_parameter.png]]
+
+## Upload Bulk Historical Data
+To upload historical (or timestamped) data, click the "Upload Data" button in the configuration page. Data can only be processed, however, if it is uploaded as a csv file in the following format:
+```
+<parameter public_id> <10 digit timestamp (is seconds)> <value (numerical)>
+```
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_upload_data.png]]
