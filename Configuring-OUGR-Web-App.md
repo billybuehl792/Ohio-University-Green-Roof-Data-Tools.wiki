@@ -26,9 +26,22 @@ Users may be deleted by selecting "delete" in the first column and row of the de
 
 After users are created, edited, or deleted, admins will be redirected back to the configuration page where they will see a flashed message about their action in the top right of the screen.
 
-
 ## Create/ Edit/ Delete Devices
 ### Create Device
 A "device" in OUGR is defined as "any physical unit that collects data". To create a device, select "+new device" in the last row of the devices table. The device name should be short and specific (ex. purpleair or kestrel), the device description should contain a brief summary of the data collected by the device, and the device collection method should describe how data is retrieved from the device (ex. HTTP request, data mule, etc.).
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_device.png]]
+
+### Edit Device
+A device's name, description, and collection method can be edited from the edit device page.
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_edit_device.png]]
+
+### Delete Device
+Deleting a device functions the same as deleting a standard user. (Note: deleting a device will also delete all parameters associated with the device along with all data associated with the device's parameters)
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_delete_device.png]]
+
+## Create/ Edit/ Delete Parameters
+### Create Parameter
+A parameter is any logical metric recorded by a data logging device (ex. temperature, humidity, pressure). To create a parameter select "+new parameter" in the last row of the parameters tables.
