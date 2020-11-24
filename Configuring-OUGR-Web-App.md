@@ -4,11 +4,23 @@ In order to configure OUGR, the user must be logged in as an admin user. Once lo
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_admin_home.png]]
 
 ## Configuration Page
-The configuration page can be accessed through the nav bar (as an admin user). The page displays tables of configured users, data logging devices, and parameters along with each table item's id, public_id, name, description, etc. The configuration page also enables bulk data uploading through a formatted csv file.
+The configuration page can be accessed through the nav bar (as an admin user). This page displays tables of configured users, data logging devices, and parameters along with each table item's id, public_id, name, description, etc. The configuration page also enables bulk data uploading through a formatted csv file.
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_conf.png]]
 
 ## Create/ Edit/ Delete Users
+### Create User
 To create a user, select "+new user" in the last row of the users table. Usernames and passwords must be longer than 7 characters and contain numbers. (Note: Only standard users can be created through the frontend interface for security reasons)
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_create_user.png]]
+
+### Edit User
+The username and password of a standard user can be changed in the edit user page. To edit a standard user, select "edit" in the first column and the row of the desired user. 
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_edit_user.png]]
+
+### Delete User
+Users may be deleted by selecting "delete" in the first column and row of the desired user. Because deleting users is a permanent action, admin users must type the exact username in an input field and check a verification box.
+
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/ougr_delete_user.png]]
+
