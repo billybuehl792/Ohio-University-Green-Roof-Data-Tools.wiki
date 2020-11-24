@@ -1,0 +1,1 @@
+The [OUGR web app](http://ougr.its.ohio.edu/) is a potential alternative solution to green roof + green initiative data collection and centralization. 
