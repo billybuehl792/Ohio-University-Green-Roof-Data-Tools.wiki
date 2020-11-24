@@ -1,9 +1,10 @@
 # OUGR Documentation
 * [Home][home]
-* [Navigating Zabbix][nav]
-* [Configuring Zabbix][conf]
-* [Methodology][methods]
-* [Issues and Improvements][issues]
+* Zabbix
+  * [Navigating Zabbix][nav]
+  * [Configuring Zabbix][conf]
+  * [Methodology][methods]
+  * [Issues and Improvements][issues]
 * [Conclusion][conclusion]
 * [Resources][resources]
 * [OUGR Web App][ougr_overview]
