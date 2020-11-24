@@ -18,4 +18,4 @@
 [resources]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Resources
 
 [ougr_overview]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/OUGR-Web-App
-[ougr_nav]: #
+[ougr_nav]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Navigating-OUGR-Web-App
