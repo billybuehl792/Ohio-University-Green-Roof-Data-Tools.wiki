@@ -12,6 +12,43 @@ $ sudo apt install zabbix-sender
 ```
 The zabbix-sender utility should now be installed. Run `which zabbix_sender` to check the installation.
 For more information on installing the zabbix-sender visit [this page](https://tecadmin.net/how-to-install-zabbix-agent-on-ubuntu-20-04/).
+## zabbix-sender requests
+Alternatively, Zabbix trapper items can accept data in the form of HTTP requests
+### Live data
+```
+{
+	"request":"sender data",
+	"data":[
+		{
+			"host":"<hostname>",
+			"key":"trap",
+			"value":"test value"
+		}
+	]
+}
+```
+### Timestamped data
+```
+{
+	"request":"sender data",
+	"data":[
+		{
+			"host":"<hostname>",
+			"key":"trap",
+			"value":"test value",
+			"clock":1516710794
+		},
+		{
+			"host":"<hostname>",
+			"key":"trap",
+			"value":"test value",
+			"clock":1516710795
+		}
+	],
+	"clock":1516712029,
+	"ns":873386094
+}
+```
 
 ## Using zabbix-sender
 Once installed, using the zabbix-sender to push live or historical data to zabbix trapper items is very simple. The syntax used by the zabbix-sender for live data is as follows:
