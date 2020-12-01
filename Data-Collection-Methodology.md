@@ -101,6 +101,12 @@ To process the HTTP JSON response, use JQuery to select the desired parameter.
 After dependant items have been created (or trapper items have been changed to dependant items), zabbix should be able to display all historical and live Purple Air data.
 
 ## Kestrel
+### Parameters Collected by Kestrel
+* Relative Humidity - Humidity in %
+* Temperature - Temperature in C
+* Dew Point - Temperature to which air must be cooled to become saturated with water vapor
+* Heat Stress Index - Temperature measure which takes into account the relative humidity
+
 ### Historical Data
 Because the Kestrel sensors have no way of retrieving live data, data can only be pushed manually by a data mule.
 Once Kestrel historical data has been retrieved from the Kestrel device, it can be formatted and sent to zabbix using Kestrel from dataloggers. 
