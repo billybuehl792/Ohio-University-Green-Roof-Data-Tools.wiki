@@ -54,8 +54,8 @@ To create a PurpleAir object and retrieve formatted historical data, use the fol
 ```
 from dataloggers import PurpleAir
 
-p = PurpleAir({purple air device name}, {purple air device id})
-purple_file = {purple air historical data file}
+p = PurpleAir(<purple air device id>)
+purple_file = <purple air historical data file>
 purple_data = p.get_data(purple_file)
 ```
 
@@ -103,8 +103,8 @@ To create a Kestrel object and retrieve formatted historical data, use the follo
 ```
 from dataloggers import Kestrel
 
-k = Kestrel({kestrel name})
-kestrel_file = '{kestrel_file}'
+k = Kestrel(<kestrel name>)
+kestrel_file = '<kestrel_file>'
 kestrel_data = k.format_csv(kestrel_file)
 ```
 
@@ -134,8 +134,8 @@ To create a CampbellSci object and retrieve formatted historical data from the .
 ```
 from dataloggers import CampbellSci
 
-c = CampbellSci({device name})
-c_file = {campbell sci .dat file}
+c = CampbellSci(<device name>)
+c_file = <campbell sci .dat file>
 campbell_data = c.get_data(c_file)
 ```
 
