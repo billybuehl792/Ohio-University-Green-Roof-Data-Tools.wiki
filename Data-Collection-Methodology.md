@@ -35,6 +35,21 @@ For more information on using the zabbix sender, visit [this page](https://www.z
 
 # Data Logger Methodology
 ## Purple Air
+### Parameters collected by Purple Air
+* humidity - Humidity in %
+* temperature - Temperature in F
+* pressure - Pressure in Millibars
+* pm1_0_atm - mass concentration particle sizes ~0.3um to ~1.0um for “atmospheric” particles
+* pm2_5_atm - mass concentration particle sizes ~0.3um to ~2.5um for “atmospheric” particles
+* pm10_atm - mass concentration particle sizes ~0.3um to ~10.0um for “atmospheric” particles
+* p_0_3_um - aerodynamic diameter of >0.3 micrometer particle counts per deciliter of air
+* p_0_5_um - aerodynamic diameter of >0.5 micrometer particle counts per deciliter of air
+* p_1_0_um - aerodynamic diameter of >1.0 micrometer particle counts per deciliter of air
+* p_2_5_um - aerodynamic diameter of >2.5 micrometer particle counts per deciliter of air
+* p_5_0_um - aerodynamic diameter of >5.0 micrometer particle counts per deciliter of air
+* p_10_0_um - aerodynamic diameter of >10.0 micrometer particle counts per deciliter of air
+* rssi - WiFi strength in dbm
+
 ### Historical Data
 All Purple Air historical data can be downloaded using Purple Air’s sensor data download tool. The tool provides four csv files (with all collected parameters inconveniently divided among the four) containing all (2 minute averages) data from the device’s deployment to the current time. The csv files can then be formatted using PurpleAir from the dataloggers module.
 
