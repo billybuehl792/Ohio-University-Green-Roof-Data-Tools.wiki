@@ -6,12 +6,12 @@
   * [Configuring Zabbix][conf]
   * [Methodology][methods]
   * [Issues and Improvements][issues]
-* [Conclusion][conclusion]
-* [Resources][resources]
 * [OUGR Web App][ougr_overview]
   * [Navigating OUGR][ougr_nav]
   * [Configuring OUGR][ougr_conf]
   * [OUGR RESTful API][ougr_api]
+* [Conclusion][conclusion]
+* [Resources][resources]
 
 [home]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki
 [layout]: https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Green-Roof-Layout
