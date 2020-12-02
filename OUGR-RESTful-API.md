@@ -63,7 +63,7 @@ POSTing data functions similarly to GETting data. Simply issue a POST request to
 ```
 To POST data using Python, use the following code:
 ```
-!#python3
+#!python3
 # POST data to server
 
 import requests
