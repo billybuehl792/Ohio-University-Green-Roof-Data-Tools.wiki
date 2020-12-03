@@ -71,6 +71,8 @@ For more information on using the zabbix sender, visit [this page](https://www.z
 
 
 # Data Logger Methodology
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_collection.png]]
+
 ## Purple Air
 ### Parameters collected by Purple Air
 * humidity - Humidity in %
@@ -120,6 +122,9 @@ write_txt(purple_data)
 The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Zabbix-UI-Configuration-and-Administration).
 
 ### Live Data
+Live data from purple air loggers are first pushed to purple air's servers at [purpleair.com](https://www2.purpleair.com/), then retrieved via Zabbix. 
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/purple_collection.png]]
+
 Capturing live data from purple air requires the configuration of at least two items: an HTTP agent item, and a dependant item. The HTTP agent will send a GET request to a specified url, then collect the page's contents. Ensure the item's update interval is set to 120s (Purple Air updates every 2 minutes), history storage is set to "do not keep history", and "convert to JSON" is checked. 
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_http_item_0.png]]
@@ -206,6 +211,9 @@ write_txt(campbell_data)
 The output (`data_history/{device name}_history_{n}.txt`) can then be pushed to zabbix with the zabbix-sender command line utility. (Note: A zabbix trapper item must be preconfigured to accept incoming zabbix-sender data. See [configuring zabbix](https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/wiki/Zabbix-UI-Configuration-and-Administration).
 
 ### Live Data
+Live CR1000X data can be retrieved remotely from the CR1000X HTTP server.
+[[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/rosenthal_collection.png]]
+
 Collecting live CampbellSci data functions the same as collecting live Purple Air data. After loading all historical data, a HTTP agent item can be created and trapper items can be changed to dependant items that process the master (HTTP) item response content.
 
 To retrieve live JSON formatted data from the CampbellSci CR1000X issue a GET request or create an HTTP agent item for the following page:
