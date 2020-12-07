@@ -18,9 +18,9 @@ Hosts (data logging devices) can be created and edited in the configuration/host
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_configuration_hosts.png]]
 
 ## Zabbix Items
-Zabbix provides a variety of methodology for item configuration. Items are the means by which data is loaded into the zabbix database. The majority of green roof device configuration will occur in the item configuration menu. Collecting data from green roof data loggers will only level a fraction of the offered item types. 
+Zabbix provides a variety of methodology for item configuration. Items are the means by which data is loaded into the zabbix database. The majority of green roof device configuration will occur in the item configuration menu. Collecting data from green roof data loggers will only level a fraction of the offered item types. All Green roof related items should be configured to store history (all data points) for '365d' and trends (hourly average + min/max data) for '9125d'.
 
-Items (parameters) can be created and edited in the configuration/hosts/{host}/items tab:
+Items (parameters) can be created and edited in the configuration/hosts/<host>/items tab:
 
 [[https://github.com/billybuehl792/Ohio-University-Green-Roof-Data-Tools/blob/master/images/zabbix_configuration_items.png]]
 
