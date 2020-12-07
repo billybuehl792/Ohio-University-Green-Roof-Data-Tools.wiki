@@ -170,6 +170,9 @@ k = Kestrel(<kestrel name>)
 kestrel_file = '<kestrel_file>'
 kestrel_data = k.format_csv(kestrel_file)
 ```
+Note: Datetime column may need to be properly formatted with Excel/ Google sheets: 
+1. Select column A
+2. Format > Number > Date Time
 
 The kestrel_data dictionary can then be formatted and written to a .txt file (or series of .txt files depending on the size of the historical data)
 ```
